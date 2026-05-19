@@ -1,0 +1,12 @@
+C:\carpeta 24889\Reevaluacion_24889\Reevaluacion_24889\bin\Debug\Reevaluacion_24889.exe.config
+C:\carpeta 24889\Reevaluacion_24889\Reevaluacion_24889\bin\Debug\Reevaluacion_24889.exe
+C:\carpeta 24889\Reevaluacion_24889\Reevaluacion_24889\bin\Debug\Reevaluacion_24889.pdb
+C:\carpeta 24889\Reevaluacion_24889\Reevaluacion_24889\bin\Debug\Reevaluacion_24889.xml
+C:\carpeta 24889\Reevaluacion_24889\Reevaluacion_24889\obj\Debug\Reevaluacion_24889.vbprojAssemblyReference.cache
+C:\carpeta 24889\Reevaluacion_24889\Reevaluacion_24889\obj\Debug\Reevaluacion_24889.Form1.resources
+C:\carpeta 24889\Reevaluacion_24889\Reevaluacion_24889\obj\Debug\Reevaluacion_24889.Resources.resources
+C:\carpeta 24889\Reevaluacion_24889\Reevaluacion_24889\obj\Debug\Reevaluacion_24889.vbproj.GenerateResource.cache
+C:\carpeta 24889\Reevaluacion_24889\Reevaluacion_24889\obj\Debug\Reevaluacion_24889.vbproj.CoreCompileInputs.cache
+C:\carpeta 24889\Reevaluacion_24889\Reevaluacion_24889\obj\Debug\Reevaluacion_24889.exe
+C:\carpeta 24889\Reevaluacion_24889\Reevaluacion_24889\obj\Debug\Reevaluacion_24889.xml
+C:\carpeta 24889\Reevaluacion_24889\Reevaluacion_24889\obj\Debug\Reevaluacion_24889.pdb
